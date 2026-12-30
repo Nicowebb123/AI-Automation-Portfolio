@@ -53,4 +53,4 @@ The targeted retest was successful. Full post-improvement accuracy has not yet b
 - Human-in-the-loop design
 
 ## Conclusion
-This project demonstrates how AI can assist with business email management while maintaining human oversight for sensitive decisions. The workflow is a prototype tested using fictional emails.
+nt while maintaining human oversight for sensitive decisions. The workflow is a prototype tested using fictional emails.
